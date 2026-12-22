@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Financial Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Expected Credit Loss</h1>
+        <p><b>25 November 2026</b></p>
+    </header>
+
+    <section class="summary-lfcf">
+        <div class="card">
+            <p class="card-title">Exposure LF & CF</p>
+            <h2 class="value">15,939,381</h2>
+            <small class="note-exposure-lfcf">↓ 123,883</small>
+        </div>
+        <div class="card">
+            <p class="card-title">ECL LF & CF</p>
+            <h2 class="value">730,751</h2>
+            <small class="note-ecl-lfcf">↑ 10,245</small>
+        </div>
+    </section>
+
+    <section class="summary-inventory">
+        <div class="card">
+            <p class="card-title">Exposure CF Inventory</p>
+            <h2 class="value">28,315</h2>
+            <small class="note-exposure-inventory">↑ 6,681</small>
+        </div>
+        <div class="card">
+            <p class="card-title">ECL CF Inventory</p>
+            <h2 class="value">8,947</h2>
+            <small class="note-ecl-inventory">↑ 2,111</small>
+        </div>
+    </section>
+
+    <section class="tabel">
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="4" class="tabel-header">
+                        As of 30 November 2026
+                    </th>
+                </tr>
+                <tr class="tabel-field">
+                    <th>Bucket</th>
+                    <th>Exposure</th>
+                    <th>ECL Rate</th>
+                    <th>ECL Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="bucket">1</td>
+                    <td>14,622,085</td>
+                    <td>2.16%</td>
+                    <td>316,037</td>
+                </tr>
+                <tr>
+                    <td class="bucket">2</td>
+                    <td>661,337</td>
+                    <td>18.45%</td>
+                    <td>122,038</td>
+                </tr>
+                <tr>
+                    <td class="bucket">3</td>
+                    <td>196,573</td>
+                    <td>38.54%</td>
+                    <td>75,759</td>
+                </tr>
+                <tr>
+                    <td class="bucket">4</td>
+                    <td>169,494</td>
+                    <td>37.96%</td>
+                    <td>64,344</td>
+                </tr>
+                <tr>
+                    <td class="bucket">5A</td>
+                    <td>280,475</td>
+                    <td>51.04%</td>
+                    <td>143,156</td>
+                </tr>
+                <tr>
+                    <td class="bucket">5B</td>
+                    <td>9,416</td>
+                    <td>100%</td>
+                    <td>9,416</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <div id="table-container">
+        Loading data...
+    </div>
+
+
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
